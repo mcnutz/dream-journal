@@ -8,6 +8,20 @@ Ohne deine ausdrückliche Aktion verlässt nichts das Gerät. Keine Tracker, kei
 
 ---
 
+## 🌐 Live (GitHub Pages)
+
+Dauerhaft erreichbar, installierbar, offline-fähig:
+**<https://mcnutz.github.io/dream-journal/>**
+
+Auf dem iPhone in **Safari** öffnen → **Teilen → „Zum Home-Bildschirm"**. Danach läuft sie
+im Vollbild wie eine echte App; das Mikrofon funktioniert, weil Pages über HTTPS ausliefert.
+Jeder Push auf `main` baut & deployed automatisch (`.github/workflows/deploy.yml`).
+
+> Veröffentlicht wird nur die App – **deine Träume bleiben lokal auf dem iPhone** (IndexedDB)
+> und landen nie im Repo oder auf einem Server.
+
+---
+
 ## Schnellstart
 
 ```bash
