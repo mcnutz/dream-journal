@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #0b0b12;
+  color: #e7e7ef;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Doppeltipp-Zoom auf Buttons verhindern, ruhigere Bedienung */
+  touch-action: manipulation;
+}
+
+/* Sanftes Pulsieren um den Aufnahme-Button während der Aufnahme */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.6;
+  }
+  70% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+}
+
+.pulse-ring {
+  animation: pulse-ring 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-ring {
+    animation: none;
+  }
+}
+
+textarea,
+input {
+  font-family: inherit;
+}
+
+/* iOS: blauen Tap-Highlight entfernen */
+button {
+  -webkit-tap-highlight-color: transparent;
+}
